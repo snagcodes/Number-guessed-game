@@ -14,7 +14,7 @@ int main (){
 
     do{
         printf("guess the number");
-        scanf("%d\n",&guessed_number);
+        scanf("%d",&guessed_number);
         if ( guessed_number> randomnumber){
         printf("lower number please !\n");    
         }
